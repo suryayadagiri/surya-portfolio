@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Surya Prakash Yadagiri — Computer Science graduate specializing in Artificial Intelligence, Machine Learning, Computer Vision, and Data Analytics." />
+  <title>Surya Prakash Yadagiri — AI/ML &amp; Software Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('surya-portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Surya Prakash Yadagiri home">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <span class="brand-text">Surya Prakash</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"
+          title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to entry-level opportunities &middot; Kanigiri, AP
+          </p>
+
+          <h1 class="hero-title">
+            Surya Prakash <span class="title-accent">Yadagiri</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science graduate specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong>
+            &mdash; building practical solutions in Python, computer vision, data analytics, and web development.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="social-row" aria-label="Direct links">
+            <a href="mailto:suryayadagiri774@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              Email
+            </a>
+            <a href="tel:7569995465" class="social-chip">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z">
+                </path>
+              </svg>
+              7569995465
+            </a>
+            <a href="#" class="social-chip" data-profile-link="linkedin">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="#" class="social-chip" data-profile-link="github">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                </path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Surya Prakash Yadagiri" width="492" height="615"
+              loading="eager" />
+            <figcaption class="portrait-caption">
+              <span class="mono">B.Tech CS (AI &amp; ML)</span>
+              <span>Class of 2026</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="about-layout reveal">
+          <div class="section-heading">
+            <p class="section-kicker mono">01 / About</p>
+            <h2>Professional Summary</h2>
+          </div>
+
+          <div class="about-body">
+            <p class="lead">
+              Computer Science graduate specializing in Artificial Intelligence and Machine Learning with hands-on
+              experience in Python, SQL, data analytics, machine learning, computer vision, and application development.
+            </p>
+            <p>
+              Completed internships in Google Cloud Data Analytics and Web Development, and built academic projects
+              spanning privacy-preserving facial recognition, vehicle speed and OCR-based number plate detection, and
+              multi-modal AI. Bringing strong problem-solving, analytical thinking, teamwork, and technical
+              troubleshooting skills to an entry-level role in software development, Python development, AI/ML, data
+              analytics, or technical engineering.
+            </p>
+
+            <div class="highlights-grid" aria-label="Key highlights">
+              <div class="highlight-item">
+                <span class="highlight-value">8.26<small>/10</small></span>
+                <span class="highlight-label">B.Tech CGPA (2026)</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">2</span>
+                <span class="highlight-label">Completed Internships</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">3</span>
+                <span class="highlight-label">AI &amp; CV Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">1st</span>
+                <span class="highlight-label">Web Dev Workshop Winner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker mono">02 / Skills</p>
+          <h2>Technical Toolkit</h2>
+          <p class="section-sub">Core technologies and foundations applied across coursework, internships, and projects.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M7 14l4-4 4 3 5-6"></path>
+                </svg>
+              </span>
+              <h3>Data Analytics</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Microsoft Excel</li>
+              <li>Data Cleaning</li>
+              <li>Data Processing</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path
+                    d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12">
+                  </path>
+                </svg>
+              </span>
+              <h3>AI / ML</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Machine Learning</li>
+              <li>Deep Learning</li>
+              <li>Computer Vision</li>
+              <li>OpenCV</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z">
+                  </path>
+                </svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Jupyter Notebook</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="soft-skills-bar reveal">
+          <span class="mono soft-label">Soft Skills</span>
+          <ul class="soft-list">
+            <li>Problem Solving</li>
+            <li>Analytical Thinking</li>
+            <li>Communication</li>
+            <li>Team Collaboration</li>
+            <li>Adaptability</li>
+            <li>Technical Troubleshooting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker mono">03 / Experience</p>
+          <h2>Internships</h2>
+          <p class="section-sub">Practical exposure across cloud data analytics and web application development.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Google Cloud Data Analytics Intern</h3>
+                  <p class="org">Google Cloud &amp; EduSkills</p>
+                </div>
+                <span class="pill mono">Internship</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Gained practical exposure to data analytics, data processing, and cloud-based technologies.</li>
+                <li>Worked with data analysis concepts and developed understanding of cloud-based data workflows.</li>
+                <li>Applied analytical and problem-solving skills to understand and process structured data.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Web Development Intern</h3>
+                  <p class="org">Corizo</p>
+                </div>
+                <span class="pill mono">Internship</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Gained hands-on experience in web development and application development concepts.</li>
+                <li>Worked with web technologies and applied programming and problem-solving skills to development
+                  tasks.</li>
+                <li>Developed practical understanding of software development workflows and project requirements.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker mono">04 / Projects</p>
+          <h2>Selected Work</h2>
+          <p class="section-sub">Academic projects exploring facial recognition, computer vision, OCR, and multi-modal
+            AI.</p>
+        </div>
+
+        <div class="projects-grid reveal">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-index mono">01</span>
+              <span class="project-category mono">Biometrics &middot; ML</span>
+            </div>
+            <h3>SecureFace &ndash; Privacy-Preserving Facial Recognition</h3>
+            <p class="project-summary">
+              Facial recognition application built with Python and DeepFace to generate biometric embeddings for
+              authentication while prioritizing secure data handling.
+            </p>
+            <ul class="tag-list compact">
+              <li>Python</li>
+              <li>DeepFace</li>
+              <li>Machine Learning</li>
+            </ul>
+            <button class="project-details-btn" type="button" data-project="secureface">
+              View details
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-index mono">02</span>
+              <span class="project-category mono">Computer Vision &middot; OCR</span>
+            </div>
+            <h3>Vehicle Speed and Number Plate Detection System</h3>
+            <p class="project-summary">
+              Python-based computer vision system processing image and video streams for vehicle detection, speed
+              estimation, and OCR number plate extraction.
+            </p>
+            <ul class="tag-list compact">
+              <li>Python</li>
+              <li>OpenCV</li>
+              <li>Object Detection</li>
+              <li>OCR</li>
+            </ul>
+            <button class="project-details-btn" type="button" data-project="vehicle">
+              View details
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-index mono">03</span>
+              <span class="project-category mono">NLP &middot; Multi-Modal AI</span>
+            </div>
+            <h3>AI-Based Mental Health Companion</h3>
+            <p class="project-summary">
+              Multi-modal AI application concept combining text, facial expressions, and voice inputs using Flask, NLP
+              sentiment analysis, and OpenCV.
+            </p>
+            <ul class="tag-list compact">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>NLP</li>
+              <li>OpenCV</li>
+            </ul>
+            <button class="project-details-btn" type="button" data-project="companion">
+              View details
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Achievements & Certifications -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker mono">05 / Background</p>
+          <h2>Education, Leadership &amp; Certifications</h2>
+        </div>
+
+        <div class="edu-layout reveal">
+          <article class="card edu-card">
+            <div class="edu-meta">
+              <span class="pill mono">2026</span>
+              <span class="mono edu-cgpa">CGPA: 8.26 / 10</span>
+            </div>
+            <h3>Bachelor of Technology &ndash; Computer Science, Artificial Intelligence and Machine Learning</h3>
+            <p class="org">QIS College of Engineering and Technology</p>
+            <p class="muted-text">Ongole, Andhra Pradesh</p>
+
+            <hr class="card-divider" />
+
+            <h4 class="subhead mono">Certifications</h4>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">Google Cloud Data Analytics</span>
+                <span class="cert-issuer">EduSkills</span>
+              </li>
+              <li>
+                <span class="cert-name">Web Development Internship</span>
+                <span class="cert-issuer">Corizo</span>
+              </li>
+            </ul>
+          </article>
+
+          <div class="achievements-col">
+            <article class="card achievement-card">
+              <div class="achievement-head">
+                <span class="pill mono">Award</span>
+              </div>
+              <h3>Winner &ndash; Study Comrade Web Development Workshop</h3>
+              <ul class="bullet-list compact">
+                <li>Won a web development workshop competition as part of a two-member team.</li>
+                <li>Demonstrated teamwork, creativity, communication, and practical web development skills.</li>
+              </ul>
+            </article>
+
+            <article class="card achievement-card">
+              <div class="achievement-head">
+                <span class="pill mono">Leadership</span>
+                <span class="mono year-label">2023&ndash;2024</span>
+              </div>
+              <h3>Vice President &ndash; Rotaract Club of QIS Infinity</h3>
+              <ul class="bullet-list compact">
+                <li>Served as Vice President and contributed to planning and coordinating club activities and events.
+                </li>
+                <li>Developed leadership, communication, teamwork, and organizational skills.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div class="contact-info">
+            <p class="section-kicker mono">06 / Contact</p>
+            <h2>Let&rsquo;s connect</h2>
+            <p class="section-sub">
+              I&rsquo;m seeking entry-level opportunities in software development, Python development, AI/ML, data
+              analytics, or technical engineering. Feel free to reach out directly.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label mono">Email</span>
+                  <a href="mailto:suryayadagiri774@gmail.com" class="contact-value">suryayadagiri774@gmail.com</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="suryayadagiri774@gmail.com"
+                  aria-label="Copy email address">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label mono">Phone</span>
+                  <a href="tel:7569995465" class="contact-value">7569995465</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="7569995465"
+                  aria-label="Copy phone number">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label mono">Location</span>
+                  <span class="contact-value">Kanigiri, Andhra Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contact-form">
+            <h3>Send a quick message</h3>
+            <p class="form-hint">Opens your default email app with the message pre-filled.</p>
+
+            <label class="field">
+              <span>Your name</span>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </label>
+
+            <label class="field">
+              <span>Your email</span>
+              <input type="email" id="sender-email" name="email" placeholder="jane@example.com" required />
+            </label>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea id="sender-message" name="message" rows="4"
+                placeholder="Hi Surya, I'd like to talk about an opportunity..." required></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13"></path>
+                <path d="M22 2 15 22l-4-9-9-4 20-7Z"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Surya Prakash Yadagiri. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top mono">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <p class="project-category mono" id="modal-category"></p>
+      <h3 id="modal-title"></h3>
+      <ul class="bullet-list" id="modal-bullets"></ul>
+      <ul class="tag-list" id="modal-tags"></ul>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
