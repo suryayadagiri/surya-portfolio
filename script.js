@@ -59,6 +59,47 @@ function showToast(message) {
   }, 2800);
 }
 
+// Header scroll state + reading progress bar
+const header = document.querySelector('.site-header');
+const progressBar = document.getElementById('scroll-progress');
+let scrollTicking = false;
+
+function updateScrollUI() {
+  const scrollY = window.scrollY || document.documentElement.scrollTop;
+  if (header) {
+    header.classList.toggle('scrolled', scrollY > 12);
+  }
+  if (progressBar) {
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollY / docHeight) * 100)) : 0;
+    progressBar.style.width = `${pct.toFixed(2)}%`;
+  }
+  scrollTicking = false;
+}
+
+window.addEventListener(
+  'scroll',
+  () => {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      window.requestAnimationFrame(updateScrollUI);
+    }
+  },
+  { passive: true }
+);
+updateScrollUI();
+
+// Subtle cursor spotlight on interactive cards
+if (window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
+  document.querySelectorAll('.spotlight-card').forEach((card) => {
+    card.addEventListener('pointermove', (event) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+    });
+  });
+}
+
 // Theme toggle
 const themeToggle = document.getElementById('theme-toggle');
 if (themeToggle) {
@@ -87,6 +128,17 @@ if (menuToggle && siteNav) {
       menuToggle.setAttribute('aria-expanded', 'false');
     });
   });
+
+  document.addEventListener('click', (event) => {
+    if (
+      siteNav.classList.contains('open') &&
+      !siteNav.contains(event.target) &&
+      !menuToggle.contains(event.target)
+    ) {
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
 }
 
 // LinkedIn / GitHub profile links
@@ -106,11 +158,12 @@ document.querySelectorAll('[data-profile-link]').forEach((anchor) => {
   }
 });
 
-// Copy buttons
+// Copy buttons with icon feedback
 document.querySelectorAll('[data-copy]').forEach((btn) => {
   btn.addEventListener('click', async () => {
     const text = btn.getAttribute('data-copy');
-    const original = btn.textContent;
+    const labelEl = btn.querySelector('.copy-text');
+    const original = labelEl ? labelEl.textContent : btn.textContent;
     try {
       if (navigator.clipboard && window.isSecureContext) {
         await navigator.clipboard.writeText(text);
@@ -124,11 +177,13 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
         document.execCommand('copy');
         helper.remove();
       }
-      btn.textContent = 'Copied';
+      btn.classList.add('copied');
+      if (labelEl) labelEl.textContent = 'Copied';
       showToast(`Copied: ${text}`);
       setTimeout(() => {
-        btn.textContent = original;
-      }, 1600);
+        btn.classList.remove('copied');
+        if (labelEl) labelEl.textContent = original;
+      }, 1800);
     } catch (e) {
       showToast('Could not copy automatically. Please select and copy.');
     }
@@ -196,7 +251,7 @@ if (contactForm) {
   });
 }
 
-// Active nav link & scroll reveal
+// Active nav link & staggered scroll reveal
 const navLinks = Array.from(document.querySelectorAll('.site-nav a'));
 const sections = navLinks
   .map((link) => document.querySelector(link.getAttribute('href')))
@@ -212,7 +267,7 @@ if ('IntersectionObserver' in window) {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
 
   document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
@@ -228,7 +283,7 @@ if ('IntersectionObserver' in window) {
         }
       });
     },
-    { rootMargin: '-35% 0px -55% 0px' }
+    { rootMargin: '-32% 0px -56% 0px' }
   );
 
   sections.forEach((sec) => navObserver.observe(sec));

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
@@ -52,14 +52,14 @@
       <div class="header-actions">
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"
           title="Toggle light/dark mode">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path
               d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
             </path>
           </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
           </svg>
@@ -67,41 +67,52 @@
 
         <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu"
           aria-expanded="false" aria-controls="site-nav">
-          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+          <svg class="icon-menu" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
             stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"></path>
           </svg>
-          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+          <svg class="icon-close" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
             stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M6 6l12 12M18 6 6 18"></path>
           </svg>
         </button>
       </div>
     </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main">
     <!-- Hero -->
-    <section class="hero section">
-      <div class="container hero-grid">
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-inner">
         <div class="hero-content">
           <p class="eyebrow">
             <span class="status-dot" aria-hidden="true"></span>
-            Open to entry-level opportunities &middot; Kanigiri, AP
+            <span>Open to entry-level roles</span>
+            <span class="eyebrow-sep" aria-hidden="true">&middot;</span>
+            <span class="mono">Kanigiri, AP</span>
           </p>
 
           <h1 class="hero-title">
-            Surya Prakash <span class="title-accent">Yadagiri</span>
+            Surya Prakash
+            <span class="title-line">
+              <span class="title-accent">Yadagiri</span>
+            </span>
           </h1>
 
           <p class="hero-subtitle">
-            Computer Science graduate specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong>
-            &mdash; building practical solutions in Python, computer vision, data analytics, and web development.
+            Computer Science graduate specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong>.
+            I build practical applications with Python, computer vision, data analytics, and modern web technologies.
           </p>
 
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">
-              View Projects
+              <span>Explore Projects</span>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 5l7 7-7 7"></path>
@@ -112,53 +123,77 @@
 
           <div class="social-row" aria-label="Direct links">
             <a href="mailto:suryayadagiri774@gmail.com" class="social-chip">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
               </svg>
-              Email
+              <span>Email</span>
             </a>
             <a href="tel:7569995465" class="social-chip">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path
                   d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z">
                 </path>
               </svg>
-              7569995465
+              <span>7569995465</span>
             </a>
             <a href="#" class="social-chip" data-profile-link="linkedin">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path>
                 <rect x="2" y="9" width="4" height="12"></rect>
                 <circle cx="4" cy="4" r="2"></circle>
               </svg>
-              LinkedIn
+              <span>LinkedIn</span>
             </a>
             <a href="#" class="social-chip" data-profile-link="github">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path
                   d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
                 </path>
                 <path d="M9 18c-4.51 2-5-2-7-2"></path>
               </svg>
-              GitHub
+              <span>GitHub</span>
             </a>
           </div>
         </div>
 
         <div class="hero-visual">
-          <figure class="portrait-frame">
-            <img src="assets/profile.jpg" alt="Portrait of Surya Prakash Yadagiri" width="492" height="615"
-              loading="eager" />
-            <figcaption class="portrait-caption">
-              <span class="mono">B.Tech CS (AI &amp; ML)</span>
-              <span>Class of 2026</span>
-            </figcaption>
-          </figure>
+          <div class="portrait-stage">
+            <div class="portrait-offset" aria-hidden="true"></div>
+            <figure class="portrait-frame">
+              <div class="portrait-img-wrap">
+                <img src="assets/profile.jpg" alt="Portrait of Surya Prakash Yadagiri" width="492" height="615"
+                  loading="eager" />
+                <span class="portrait-badge mono">
+                  <span class="badge-dot" aria-hidden="true"></span>
+                  Class of 2026
+                </span>
+              </div>
+              <figcaption class="portrait-caption">
+                <span class="caption-role">B.Tech CS (AI &amp; ML)</span>
+                <span class="mono caption-score">8.26 CGPA</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Focus Bar -->
+      <div class="focus-strip">
+        <div class="container focus-inner mono">
+          <span>Python &amp; SQL</span>
+          <span class="focus-sep" aria-hidden="true">/</span>
+          <span>Computer Vision</span>
+          <span class="focus-sep" aria-hidden="true">/</span>
+          <span>Machine Learning</span>
+          <span class="focus-sep" aria-hidden="true">/</span>
+          <span>Data Analytics</span>
+          <span class="focus-sep" aria-hidden="true">/</span>
+          <span>Web Development</span>
         </div>
       </div>
     </section>
@@ -166,10 +201,10 @@
     <!-- About -->
     <section class="section section-alt" id="about">
       <div class="container">
-        <div class="about-layout reveal">
-          <div class="section-heading">
-            <p class="section-kicker mono">01 / About</p>
-            <h2>Professional Summary</h2>
+        <div class="editorial-grid reveal">
+          <div class="section-meta">
+            <p class="section-kicker mono">01 &mdash; About</p>
+            <h2 class="section-title">Building thoughtful,<br /><em class="serif-em">practical</em> software.</h2>
           </div>
 
           <div class="about-body">
@@ -177,30 +212,30 @@
               Computer Science graduate specializing in Artificial Intelligence and Machine Learning with hands-on
               experience in Python, SQL, data analytics, machine learning, computer vision, and application development.
             </p>
-            <p>
-              Completed internships in Google Cloud Data Analytics and Web Development, and built academic projects
+            <p class="body-muted">
+              Completed internships in Google Cloud Data Analytics and Web Development, and developed academic projects
               spanning privacy-preserving facial recognition, vehicle speed and OCR-based number plate detection, and
               multi-modal AI. Bringing strong problem-solving, analytical thinking, teamwork, and technical
               troubleshooting skills to an entry-level role in software development, Python development, AI/ML, data
               analytics, or technical engineering.
             </p>
 
-            <div class="highlights-grid" aria-label="Key highlights">
-              <div class="highlight-item">
-                <span class="highlight-value">8.26<small>/10</small></span>
-                <span class="highlight-label">B.Tech CGPA (2026)</span>
+            <div class="stat-band" aria-label="Key highlights">
+              <div class="stat-cell">
+                <span class="stat-num">8.26<small>/10</small></span>
+                <span class="stat-label">B.Tech CGPA (2026)</span>
               </div>
-              <div class="highlight-item">
-                <span class="highlight-value">2</span>
-                <span class="highlight-label">Completed Internships</span>
+              <div class="stat-cell">
+                <span class="stat-num">02</span>
+                <span class="stat-label">Internships Completed</span>
               </div>
-              <div class="highlight-item">
-                <span class="highlight-value">3</span>
-                <span class="highlight-label">AI &amp; CV Projects</span>
+              <div class="stat-cell">
+                <span class="stat-num">03</span>
+                <span class="stat-label">AI &amp; Vision Projects</span>
               </div>
-              <div class="highlight-item">
-                <span class="highlight-value">1st</span>
-                <span class="highlight-label">Web Dev Workshop Winner</span>
+              <div class="stat-cell">
+                <span class="stat-num">1st</span>
+                <span class="stat-label">Web Dev Workshop Winner</span>
               </div>
             </div>
           </div>
@@ -212,52 +247,17 @@
     <section class="section" id="skills">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker mono">02 / Skills</p>
-          <h2>Technical Toolkit</h2>
-          <p class="section-sub">Core technologies and foundations applied across coursework, internships, and projects.
-          </p>
+          <div>
+            <p class="section-kicker mono">02 &mdash; Skills</p>
+            <h2 class="section-title">Technical Toolkit</h2>
+          </div>
+          <p class="section-sub">Core languages, frameworks, and analytical foundations applied across coursework,
+            internships, and academic builds.</p>
         </div>
 
-        <div class="skills-grid reveal">
-          <article class="card skill-card">
-            <div class="skill-card-head">
-              <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              </span>
-              <h3>Programming</h3>
-            </div>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>SQL</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card">
-            <div class="skill-card-head">
-              <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 3v18h18"></path>
-                  <path d="M7 14l4-4 4 3 5-6"></path>
-                </svg>
-              </span>
-              <h3>Data Analytics</h3>
-            </div>
-            <ul class="tag-list">
-              <li>Pandas</li>
-              <li>NumPy</li>
-              <li>Microsoft Excel</li>
-              <li>Data Cleaning</li>
-              <li>Data Processing</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card">
-            <div class="skill-card-head">
+        <div class="bento-skills">
+          <article class="card bento-card bento-wide spotlight-card reveal" style="--delay: 0ms">
+            <div class="bento-top">
               <span class="skill-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
                   stroke-linecap="round" stroke-linejoin="round">
@@ -267,8 +267,11 @@
                   </path>
                 </svg>
               </span>
-              <h3>AI / ML</h3>
+              <span class="bento-num mono">01</span>
             </div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p class="bento-desc">Model pipelines, facial biometric embeddings, object detection, and real-time image
+              processing workflows.</p>
             <ul class="tag-list">
               <li>Machine Learning</li>
               <li>Deep Learning</li>
@@ -277,8 +280,49 @@
             </ul>
           </article>
 
-          <article class="card skill-card">
-            <div class="skill-card-head">
+          <article class="card bento-card spotlight-card reveal" style="--delay: 70ms">
+            <div class="bento-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="bento-num mono">02</span>
+            </div>
+            <h3>Programming</h3>
+            <p class="bento-desc">Core scripting, data querying, and application logic.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card bento-card bento-wide spotlight-card reveal" style="--delay: 140ms">
+            <div class="bento-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M7 14l4-4 4 3 5-6"></path>
+                </svg>
+              </span>
+              <span class="bento-num mono">03</span>
+            </div>
+            <h3>Data Analytics</h3>
+            <p class="bento-desc">Transforming raw structured datasets into clean, analysis-ready insights.</p>
+            <ul class="tag-list">
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Microsoft Excel</li>
+              <li>Data Cleaning</li>
+              <li>Data Processing</li>
+            </ul>
+          </article>
+
+          <article class="card bento-card spotlight-card reveal" style="--delay: 210ms">
+            <div class="bento-top">
               <span class="skill-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
                   stroke-linecap="round" stroke-linejoin="round">
@@ -287,8 +331,10 @@
                   </path>
                 </svg>
               </span>
-              <h3>Tools</h3>
+              <span class="bento-num mono">04</span>
             </div>
+            <h3>Developer Tools</h3>
+            <p class="bento-desc">Version control and interactive experimentation environments.</p>
             <ul class="tag-list">
               <li>Git</li>
               <li>GitHub</li>
@@ -315,22 +361,23 @@
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker mono">03 / Experience</p>
-          <h2>Internships</h2>
-          <p class="section-sub">Practical exposure across cloud data analytics and web application development.</p>
+          <div>
+            <p class="section-kicker mono">03 &mdash; Experience</p>
+            <h2 class="section-title">Internships</h2>
+          </div>
+          <p class="section-sub">Hands-on exposure across cloud data analytics workflows and modern web application
+            development.</p>
         </div>
 
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="card timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <h3>Google Cloud Data Analytics Intern</h3>
-                  <p class="org">Google Cloud &amp; EduSkills</p>
-                </div>
-                <span class="pill mono">Internship</span>
-              </div>
+        <div class="exp-list">
+          <article class="exp-row reveal" style="--delay: 0ms">
+            <div class="exp-left">
+              <span class="pill mono">Internship</span>
+              <p class="exp-org">Google Cloud &amp; EduSkills</p>
+              <span class="exp-track mono">Data &amp; Cloud Track</span>
+            </div>
+            <div class="exp-right">
+              <h3>Google Cloud Data Analytics Intern</h3>
               <ul class="bullet-list">
                 <li>Gained practical exposure to data analytics, data processing, and cloud-based technologies.</li>
                 <li>Worked with data analysis concepts and developed understanding of cloud-based data workflows.</li>
@@ -339,16 +386,14 @@
             </div>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="card timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <h3>Web Development Intern</h3>
-                  <p class="org">Corizo</p>
-                </div>
-                <span class="pill mono">Internship</span>
-              </div>
+          <article class="exp-row reveal" style="--delay: 90ms">
+            <div class="exp-left">
+              <span class="pill mono">Internship</span>
+              <p class="exp-org">Corizo</p>
+              <span class="exp-track mono">Web Development Track</span>
+            </div>
+            <div class="exp-right">
+              <h3>Web Development Intern</h3>
               <ul class="bullet-list">
                 <li>Gained hands-on experience in web development and application development concepts.</li>
                 <li>Worked with web technologies and applied programming and problem-solving skills to development
@@ -365,85 +410,211 @@
     <section class="section" id="projects">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker mono">04 / Projects</p>
-          <h2>Selected Work</h2>
-          <p class="section-sub">Academic projects exploring facial recognition, computer vision, OCR, and multi-modal
-            AI.</p>
+          <div>
+            <p class="section-kicker mono">04 &mdash; Projects</p>
+            <h2 class="section-title">Selected Work</h2>
+          </div>
+          <p class="section-sub">Academic projects exploring privacy-preserving biometrics, computer vision, OCR, and
+            multi-modal AI.</p>
         </div>
 
-        <div class="projects-grid reveal">
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-index mono">01</span>
-              <span class="project-category mono">Biometrics &middot; ML</span>
-            </div>
-            <h3>SecureFace &ndash; Privacy-Preserving Facial Recognition</h3>
-            <p class="project-summary">
-              Facial recognition application built with Python and DeepFace to generate biometric embeddings for
-              authentication while prioritizing secure data handling.
-            </p>
-            <ul class="tag-list compact">
-              <li>Python</li>
-              <li>DeepFace</li>
-              <li>Machine Learning</li>
-            </ul>
-            <button class="project-details-btn" type="button" data-project="secureface">
-              View details
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"></path>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card spotlight-card reveal" style="--delay: 0ms">
+            <div class="project-visual pv-secure" aria-hidden="true">
+              <svg viewBox="0 0 320 176" class="project-svg" fill="none">
+                <defs>
+                  <pattern id="dots-1" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="1" fill="currentColor" opacity="0.22" />
+                  </pattern>
+                </defs>
+                <rect width="320" height="176" fill="url(#dots-1)" />
+                <!-- outer corner reticle -->
+                <path d="M96 42H80V58M224 42H240V58M96 134H80V118M224 134H240V118" stroke="var(--accent)"
+                  stroke-width="2" stroke-linecap="round" />
+                <!-- subtle face mesh ellipse & nodes -->
+                <ellipse cx="160" cy="88" rx="34" ry="42" stroke="var(--accent)" stroke-width="1.4"
+                  stroke-dasharray="4 4" opacity="0.65" />
+                <path d="M138 78L160 66L182 78L174 108L160 118L146 108L138 78Z" stroke="var(--accent)"
+                  stroke-width="1.2" opacity="0.7" />
+                <path d="M138 78H182M160 66V118M146 108L160 92L174 108" stroke="var(--accent)" stroke-width="1"
+                  opacity="0.45" />
+                <circle cx="147" cy="78" r="2.8" fill="var(--accent)" />
+                <circle cx="173" cy="78" r="2.8" fill="var(--accent)" />
+                <circle cx="160" cy="92" r="2.8" fill="var(--accent)" />
+                <circle cx="160" cy="66" r="2.2" fill="var(--accent)" opacity="0.8" />
+                <circle cx="160" cy="118" r="2.2" fill="var(--accent)" opacity="0.8" />
+                <circle cx="146" cy="108" r="2" fill="var(--accent)" opacity="0.7" />
+                <circle cx="174" cy="108" r="2" fill="var(--accent)" opacity="0.7" />
+                <!-- side hash pills -->
+                <rect x="20" y="72" width="44" height="10" rx="5" fill="var(--accent)" opacity="0.14" />
+                <rect x="20" y="88" width="32" height="10" rx="5" fill="var(--accent)" opacity="0.22" />
+                <rect x="256" y="72" width="44" height="10" rx="5" fill="var(--accent)" opacity="0.22" />
+                <rect x="268" y="88" width="32" height="10" rx="5" fill="var(--accent)" opacity="0.14" />
+                <line x1="92" y1="92" x2="228" y2="92" stroke="var(--warm)" stroke-width="1.3" opacity="0.75" />
               </svg>
-            </button>
+              <span class="pv-label mono">EMBEDDING // AUTH</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-index mono">01</span>
+                <span class="project-category mono">Biometrics &middot; ML</span>
+              </div>
+              <h3>SecureFace &ndash; Privacy-Preserving Facial Recognition</h3>
+              <p class="project-summary">
+                Facial recognition application built with Python and DeepFace to generate biometric embeddings for
+                authentication while prioritizing secure data handling.
+              </p>
+              <ul class="tag-list compact">
+                <li>Python</li>
+                <li>DeepFace</li>
+                <li>Machine Learning</li>
+              </ul>
+              <button class="project-details-btn" type="button" data-project="secureface">
+                <span>View case details</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-index mono">02</span>
-              <span class="project-category mono">Computer Vision &middot; OCR</span>
-            </div>
-            <h3>Vehicle Speed and Number Plate Detection System</h3>
-            <p class="project-summary">
-              Python-based computer vision system processing image and video streams for vehicle detection, speed
-              estimation, and OCR number plate extraction.
-            </p>
-            <ul class="tag-list compact">
-              <li>Python</li>
-              <li>OpenCV</li>
-              <li>Object Detection</li>
-              <li>OCR</li>
-            </ul>
-            <button class="project-details-btn" type="button" data-project="vehicle">
-              View details
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"></path>
+          <!-- Project 2 -->
+          <article class="card project-card spotlight-card reveal" style="--delay: 80ms">
+            <div class="project-visual pv-vision" aria-hidden="true">
+              <svg viewBox="0 0 320 176" class="project-svg" fill="none">
+                <defs>
+                  <pattern id="dots-2" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="1" fill="currentColor" opacity="0.22" />
+                  </pattern>
+                </defs>
+                <rect width="320" height="176" fill="url(#dots-2)" />
+                <!-- road perspective lines -->
+                <path d="M50 162L134 38M270 162L186 38" stroke="currentColor" stroke-width="1.2" opacity="0.22" />
+                <path d="M160 40V162" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="6 7" opacity="0.4" />
+                <!-- vehicle bounding box -->
+                <rect x="94" y="48" width="132" height="74" rx="6" stroke="var(--accent)" stroke-width="1.8"
+                  fill="var(--accent)" fill-opacity="0.06" />
+                <path d="M116 96L128 74H192L204 96V110H116V96Z" stroke="var(--accent)" stroke-width="1.4"
+                  opacity="0.85" />
+                <circle cx="134" cy="110" r="5" stroke="var(--accent)" stroke-width="1.4" fill="var(--surface)" />
+                <circle cx="186" cy="110" r="5" stroke="var(--accent)" stroke-width="1.4" fill="var(--surface)" />
+                <!-- OCR plate box -->
+                <rect x="132" y="132" width="56" height="18" rx="4" stroke="var(--warm)" stroke-width="1.5"
+                  fill="var(--surface)" />
+                <line x1="140" y1="141" x2="180" y2="141" stroke="var(--warm)" stroke-width="2"
+                  stroke-dasharray="5 3" />
+                <!-- speed badge -->
+                <rect x="94" y="30" width="54" height="16" rx="4" fill="var(--accent)" />
+                <rect x="102" y="36.5" width="38" height="3" rx="1.5" fill="var(--surface)" />
+                <!-- detection arrow -->
+                <path d="M238 96H272M264 88L272 96L264 104" stroke="var(--accent)" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
               </svg>
-            </button>
+              <span class="pv-label mono">CV // SPEED + OCR</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-index mono">02</span>
+                <span class="project-category mono">Computer Vision &middot; OCR</span>
+              </div>
+              <h3>Vehicle Speed and Number Plate Detection System</h3>
+              <p class="project-summary">
+                Python-based computer vision system processing image and video streams for vehicle detection, speed
+                estimation, and OCR number plate extraction.
+              </p>
+              <ul class="tag-list compact">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>Object Detection</li>
+                <li>OCR</li>
+              </ul>
+              <button class="project-details-btn" type="button" data-project="vehicle">
+                <span>View case details</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-index mono">03</span>
-              <span class="project-category mono">NLP &middot; Multi-Modal AI</span>
-            </div>
-            <h3>AI-Based Mental Health Companion</h3>
-            <p class="project-summary">
-              Multi-modal AI application concept combining text, facial expressions, and voice inputs using Flask, NLP
-              sentiment analysis, and OpenCV.
-            </p>
-            <ul class="tag-list compact">
-              <li>Python</li>
-              <li>Flask</li>
-              <li>NLP</li>
-              <li>OpenCV</li>
-            </ul>
-            <button class="project-details-btn" type="button" data-project="companion">
-              View details
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"></path>
+          <!-- Project 3 -->
+          <article class="card project-card spotlight-card reveal" style="--delay: 160ms">
+            <div class="project-visual pv-nlp" aria-hidden="true">
+              <svg viewBox="0 0 320 176" class="project-svg" fill="none">
+                <defs>
+                  <pattern id="dots-3" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="1" fill="currentColor" opacity="0.22" />
+                  </pattern>
+                </defs>
+                <rect width="320" height="176" fill="url(#dots-3)" />
+                <!-- connecting arcs from 3 modalities to core -->
+                <path d="M84 52C116 52 124 88 156 88" stroke="var(--accent)" stroke-width="1.4" opacity="0.55" />
+                <path d="M84 88H156" stroke="var(--accent)" stroke-width="1.4" opacity="0.55" />
+                <path d="M84 124C116 124 124 88 156 88" stroke="var(--accent)" stroke-width="1.4" opacity="0.55" />
+                <!-- modality chips -->
+                <rect x="34" y="40" width="50" height="24" rx="12" stroke="var(--accent)" stroke-width="1.3"
+                  fill="var(--surface)" />
+                <rect x="46" y="50" width="26" height="4" rx="2" fill="var(--accent)" opacity="0.65" />
+
+                <rect x="34" y="76" width="50" height="24" rx="12" stroke="var(--accent)" stroke-width="1.3"
+                  fill="var(--surface)" />
+                <path d="M47 88V84M53 93V83M59 90V86M65 92V84M71 89V87" stroke="var(--accent)" stroke-width="1.6"
+                  stroke-linecap="round" />
+
+                <rect x="34" y="112" width="50" height="24" rx="12" stroke="var(--accent)" stroke-width="1.3"
+                  fill="var(--surface)" />
+                <circle cx="59" cy="124" r="6" stroke="var(--accent)" stroke-width="1.3" />
+                <circle cx="57" cy="122.5" r="0.9" fill="var(--accent)" />
+                <circle cx="61" cy="122.5" r="0.9" fill="var(--accent)" />
+                <path d="M56.5 126C57.7 127.4 60.3 127.4 61.5 126" stroke="var(--accent)" stroke-width="1"
+                  stroke-linecap="round" />
+
+                <!-- AI fusion core -->
+                <circle cx="176" cy="88" r="24" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)"
+                  stroke-width="1.5" />
+                <circle cx="176" cy="88" r="12" fill="var(--accent)" fill-opacity="0.22" />
+                <path d="M167 88H171L174 80L178 96L181 88H185" stroke="var(--warm)" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- output response bubble -->
+                <path d="M200 88H222" stroke="var(--accent)" stroke-width="1.4" opacity="0.65" />
+                <rect x="222" y="66" width="66" height="44" rx="12" stroke="var(--accent)" stroke-width="1.4"
+                  fill="var(--surface)" />
+                <rect x="234" y="79" width="42" height="4.5" rx="2.25" fill="var(--accent)" opacity="0.7" />
+                <rect x="234" y="89" width="28" height="4.5" rx="2.25" fill="var(--accent)" opacity="0.35" />
               </svg>
-            </button>
+              <span class="pv-label mono">NLP // MULTI-MODAL</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-index mono">03</span>
+                <span class="project-category mono">NLP &middot; Multi-Modal AI</span>
+              </div>
+              <h3>AI-Based Mental Health Companion</h3>
+              <p class="project-summary">
+                Multi-modal AI application concept combining text, facial expressions, and voice inputs using Flask, NLP
+                sentiment analysis, and OpenCV.
+              </p>
+              <ul class="tag-list compact">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>NLP</li>
+                <li>OpenCV</li>
+              </ul>
+              <button class="project-details-btn" type="button" data-project="companion">
+                <span>View case details</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
           </article>
         </div>
       </div>
@@ -453,14 +624,16 @@
     <section class="section section-alt" id="education">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker mono">05 / Background</p>
-          <h2>Education, Leadership &amp; Certifications</h2>
+          <div>
+            <p class="section-kicker mono">05 &mdash; Background</p>
+            <h2 class="section-title">Education, Leadership &amp; Certifications</h2>
+          </div>
         </div>
 
-        <div class="edu-layout reveal">
-          <article class="card edu-card">
+        <div class="edu-layout">
+          <article class="card edu-card spotlight-card reveal" style="--delay: 0ms">
             <div class="edu-meta">
-              <span class="pill mono">2026</span>
+              <span class="pill mono">Class of 2026</span>
               <span class="mono edu-cgpa">CGPA: 8.26 / 10</span>
             </div>
             <h3>Bachelor of Technology &ndash; Computer Science, Artificial Intelligence and Machine Learning</h3>
@@ -472,20 +645,34 @@
             <h4 class="subhead mono">Certifications</h4>
             <ul class="cert-list">
               <li>
-                <span class="cert-name">Google Cloud Data Analytics</span>
-                <span class="cert-issuer">EduSkills</span>
+                <span class="cert-info">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="6"></circle>
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                  </svg>
+                  <span class="cert-name">Google Cloud Data Analytics</span>
+                </span>
+                <span class="cert-issuer mono">EduSkills</span>
               </li>
               <li>
-                <span class="cert-name">Web Development Internship</span>
-                <span class="cert-issuer">Corizo</span>
+                <span class="cert-info">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="6"></circle>
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                  </svg>
+                  <span class="cert-name">Web Development Internship</span>
+                </span>
+                <span class="cert-issuer mono">Corizo</span>
               </li>
             </ul>
           </article>
 
           <div class="achievements-col">
-            <article class="card achievement-card">
+            <article class="card achievement-card spotlight-card reveal" style="--delay: 80ms">
               <div class="achievement-head">
-                <span class="pill mono">Award</span>
+                <span class="pill pill-warm mono">Award</span>
               </div>
               <h3>Winner &ndash; Study Comrade Web Development Workshop</h3>
               <ul class="bullet-list compact">
@@ -494,7 +681,7 @@
               </ul>
             </article>
 
-            <article class="card achievement-card">
+            <article class="card achievement-card spotlight-card reveal" style="--delay: 140ms">
               <div class="achievement-head">
                 <span class="pill mono">Leadership</span>
                 <span class="mono year-label">2023&ndash;2024</span>
@@ -514,13 +701,13 @@
     <!-- Contact -->
     <section class="section" id="contact">
       <div class="container">
-        <div class="contact-layout reveal">
+        <div class="contact-shell reveal">
           <div class="contact-info">
-            <p class="section-kicker mono">06 / Contact</p>
-            <h2>Let&rsquo;s connect</h2>
-            <p class="section-sub">
-              I&rsquo;m seeking entry-level opportunities in software development, Python development, AI/ML, data
-              analytics, or technical engineering. Feel free to reach out directly.
+            <p class="section-kicker mono">06 &mdash; Contact</p>
+            <h2 class="contact-title">Let&rsquo;s build<br />something <em class="serif-em">meaningful.</em></h2>
+            <p class="contact-sub">
+              Seeking entry-level opportunities in software development, Python development, AI/ML, data analytics, or
+              technical engineering. Reach out directly anytime.
             </p>
 
             <div class="contact-items">
@@ -530,7 +717,18 @@
                   <a href="mailto:suryayadagiri774@gmail.com" class="contact-value">suryayadagiri774@gmail.com</a>
                 </div>
                 <button class="copy-btn" type="button" data-copy="suryayadagiri774@gmail.com"
-                  aria-label="Copy email address">Copy</button>
+                  aria-label="Copy email address">
+                  <svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="check-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span class="copy-text">Copy</span>
+                </button>
               </div>
 
               <div class="contact-item">
@@ -538,8 +736,18 @@
                   <span class="contact-label mono">Phone</span>
                   <a href="tel:7569995465" class="contact-value">7569995465</a>
                 </div>
-                <button class="copy-btn" type="button" data-copy="7569995465"
-                  aria-label="Copy phone number">Copy</button>
+                <button class="copy-btn" type="button" data-copy="7569995465" aria-label="Copy phone number">
+                  <svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="check-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span class="copy-text">Copy</span>
+                </button>
               </div>
 
               <div class="contact-item">
@@ -551,7 +759,7 @@
             </div>
           </div>
 
-          <form class="card contact-form" id="contact-form">
+          <form class="contact-form" id="contact-form">
             <h3>Send a quick message</h3>
             <p class="form-hint">Opens your default email app with the message pre-filled.</p>
 
@@ -571,8 +779,8 @@
                 placeholder="Hi Surya, I'd like to talk about an opportunity..." required></textarea>
             </label>
 
-            <button type="submit" class="btn btn-primary btn-full">
-              Compose Email
+            <button type="submit" class="btn btn-light btn-full">
+              <span>Compose Email</span>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M22 2 11 13"></path>
@@ -587,7 +795,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Surya Prakash Yadagiri. Built with HTML, CSS &amp; JavaScript.</p>
+      <p>&copy; <span id="year">2026</span> Surya Prakash Yadagiri &mdash; Crafted with clean HTML, CSS &amp;
+        JavaScript.</p>
       <a href="#top" class="back-to-top mono">Back to top &uarr;</a>
     </div>
   </footer>
